@@ -1,0 +1,14 @@
+{
+  "id": "user-1",
+  "name": "Alex Rivera",
+  "title": "Senior Data Architect",
+  "email": "alex.rivera@lumina.com",
+  "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&h=200&fit=crop&crop=face",
+  "completedCourses": 12,
+  "certificates": 5,
+  "streak": 15,
+  "dailyGoalMinutes": 60,
+  "dailyGoalProgress": 45,
+  "weeklyGoalProgress": 75,
+  "points": 450
+}

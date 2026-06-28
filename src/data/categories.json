@@ -1,0 +1,12 @@
+[
+  { "id": "all", "name": "All Courses", "icon": "apps" },
+  { "id": "data-science", "name": "Data Science", "icon": "chart-line" },
+  { "id": "ui-ux", "name": "UI/UX", "icon": "palette" },
+  { "id": "coding", "name": "Coding", "icon": "code-tags" },
+  { "id": "design", "name": "Design", "icon": "brush" },
+  { "id": "finance", "name": "Finance", "icon": "currency-usd" },
+  { "id": "security", "name": "Security", "icon": "shield-lock" },
+  { "id": "business", "name": "Business", "icon": "briefcase" },
+  { "id": "cloud", "name": "Cloud", "icon": "cloud" },
+  { "id": "fintech", "name": "Fintech", "icon": "bank" }
+]

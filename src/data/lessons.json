@@ -1,0 +1,170 @@
+{
+  "instructors": [
+    {
+      "id": "instructor-1",
+      "name": "Alex Rivera",
+      "title": "VP of Product, TechCorp",
+      "bio": "Alex has over 15 years of experience in product strategy and data architecture. He has led product teams at Fortune 500 companies and authored three bestselling books on product management.",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&h=200&fit=crop&crop=face",
+      "students": "45k",
+      "courses": 22
+    }
+  ],
+  "courseDetails": {
+    "course-8": {
+      "about": "This comprehensive course takes you from product vision to execution-ready roadmaps. You'll learn strategic frameworks used by top tech companies to prioritize features, align stakeholders, and deliver products that users love.",
+      "overallProgress": 45,
+      "status": "In Progress",
+      "includes": [
+        "15 Downloadable PDFs",
+        "Full Lifetime Access",
+        "Certificate of Completion"
+      ],
+      "curriculum": [
+        {
+          "id": "mod-1",
+          "number": 1,
+          "title": "The Strategic Mindset",
+          "subtitle": "4 Lessons • 45m",
+          "lessons": [
+            { "id": "l-1", "title": "Defining Product Vision", "duration": "12:00", "isCompleted": true },
+            { "id": "l-2", "title": "Market Analysis Framework", "duration": "10:30", "isCompleted": true },
+            { "id": "l-3", "title": "Competitive Positioning", "duration": "11:00", "isCompleted": false },
+            { "id": "l-4", "title": "Vision Communication", "duration": "11:30", "isCompleted": false }
+          ]
+        },
+        {
+          "id": "mod-2",
+          "number": 2,
+          "title": "Market Analysis & Fit",
+          "subtitle": "5 Lessons • 55m",
+          "lessons": [
+            { "id": "l-5", "title": "Customer Discovery", "duration": "12:00", "isCompleted": false },
+            { "id": "l-6", "title": "Jobs to Be Done", "duration": "10:00", "isCompleted": false },
+            { "id": "l-7", "title": "Product-Market Fit", "duration": "11:00", "isCompleted": false },
+            { "id": "l-8", "title": "Validation Techniques", "duration": "11:00", "isCompleted": false },
+            { "id": "l-9", "title": "Metrics That Matter", "duration": "11:00", "isCompleted": false }
+          ]
+        }
+      ]
+    }
+  },
+  "lessons": [
+    {
+      "id": "lesson-4",
+      "courseId": "course-9",
+      "moduleNumber": 4,
+      "moduleTitle": "Module 4: Advanced Architectural Patterns",
+      "title": "Deep Dive: Microservices Orchestration with Lumina-Core",
+      "duration": "22 min",
+      "type": "Video + Lab",
+      "isCompleted": false,
+      "videoThumbnail": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=800&h=450&fit=crop",
+      "notes": {
+        "paragraphs": [
+          "In this session, we explore the transition from monolithic architectures to orchestrated microservices. Understanding this shift is critical for building scalable, maintainable systems.",
+          "Microservices orchestration involves coordinating multiple independent services to deliver a unified business capability. Unlike choreography, orchestration provides a central coordinator that manages the workflow."
+        ],
+        "highlights": [
+          { "term": "monolithic architectures", "text": "monolithic architectures" },
+          { "term": "orchestrated microservices", "text": "orchestrated microservices" }
+        ],
+        "keyTakeaway": "State management across distributed services requires careful consideration of consistency models. Choose between strong consistency and eventual consistency based on your business requirements.",
+        "implementationSteps": [
+          "Define service boundaries using Domain-Driven Design",
+          "Implement an API gateway for external communication",
+          "Set up service discovery and health checks",
+          "Configure distributed tracing for observability",
+          "Establish circuit breakers for fault tolerance"
+        ],
+        "bestPractice": "Always design for failure. Assume any service can go down at any time and build your orchestration layer to handle graceful degradation.",
+        "commonMistake": "Creating too many microservices too early. Start with a modular monolith and extract services only when you have clear boundaries and scaling needs."
+      },
+      "resourcesCount": 12,
+      "courseProgress": 65,
+      "lessonsCompleted": 12,
+      "totalLessons": 18,
+      "nextLesson": {
+        "id": "lesson-5",
+        "title": "Lesson 5: Deployment Strategies",
+        "duration": "15 min",
+        "type": "Video + Lab",
+        "thumbnail": "https://images.unsplash.com/photo-1667372393119-3d4c48d07fc9?w=200&h=120&fit=crop"
+      }
+    }
+  ],
+  "enrolledCourses": [
+    {
+      "id": "course-enrolled-1",
+      "title": "Advanced Architectural Design Systems",
+      "description": "Master the art of building scalable UI systems using modern atomic design principles.",
+      "category": "Web Development",
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&h=400&fit=crop",
+      "progress": 80,
+      "type": "featured"
+    },
+    {
+      "id": "course-10",
+      "title": "Machine Learning Fundamentals",
+      "description": "Data structures & algorithms.",
+      "category": "Data Science",
+      "image": "https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=800&h=200&fit=crop",
+      "progress": 20,
+      "type": "standard"
+    },
+    {
+      "id": "course-ui-ux",
+      "title": "UI/UX Principles: Dark Mode",
+      "description": "Learn dark mode design patterns and accessibility.",
+      "category": "Design",
+      "image": "",
+      "progress": 33,
+      "type": "compact",
+      "lessonsCompleted": 4,
+      "totalLessons": 12
+    },
+    {
+      "id": "course-rust",
+      "title": "Rust Performance Engineering",
+      "description": "Continue where you left off: Memory Safety",
+      "category": "Coding",
+      "image": "",
+      "progress": 45,
+      "type": "resume",
+      "resumeLesson": "Memory Safety"
+    }
+  ],
+  "schedule": [
+    {
+      "id": "sched-1",
+      "title": "Live Workshop",
+      "time": "2:00 PM",
+      "category": "Data Science",
+      "isCompleted": false,
+      "isActive": true
+    },
+    {
+      "id": "sched-2",
+      "title": "Quiz: Python Basics",
+      "time": "Completed",
+      "category": "",
+      "isCompleted": true,
+      "isActive": false
+    }
+  ],
+  "learningActivity": {
+    "hoursSpent": 24.5,
+    "lessonsFinished": 12,
+    "certificates": 3,
+    "avgQuizScore": 88
+  },
+  "continueLearning": {
+    "courseId": "course-9",
+    "label": "Continue Learning",
+    "title": "Advanced Neural Architectures",
+    "subtitle": "Module 4: Convolutional Layers",
+    "progress": 68,
+    "image": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=800&h=300&fit=crop"
+  },
+  "recommendedCourses": ["course-7", "course-2", "course-4"]
+}
